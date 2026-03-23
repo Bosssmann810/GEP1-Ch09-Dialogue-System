@@ -6,6 +6,7 @@ public class PlayerInteractionController : MonoBehaviour
     // Use this bool in the inspector to enable or disable debug messages in the console.
     public bool debugEnabled = false;
 
+    
     // This holds the Interactable object we are currently in range of.
     // It stays 'null' until we touch something that implements IInteractable.
     private IInteractable targetInteractable;

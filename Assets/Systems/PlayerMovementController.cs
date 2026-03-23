@@ -24,7 +24,14 @@ public class PlayerMovementController : MonoBehaviour
     public bool moveEnabled = true;
 
 
-
+    public void DisableMovment()
+    {
+        moveEnabled = false;
+    }
+    public void EnableMovement()
+    {
+        moveEnabled = true;
+    }
 
 
     private void Awake()

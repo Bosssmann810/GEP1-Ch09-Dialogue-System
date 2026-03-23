@@ -23,7 +23,10 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TMP_Text dialogueText;
 
-
+    public void ChangeText(string sentance)
+    {
+        dialogueText.text = sentance;
+    }
 
 
 

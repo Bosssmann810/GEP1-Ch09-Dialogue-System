@@ -495,6 +495,52 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &410830590
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 410830592}
+  - component: {fileID: 410830591}
+  m_Layer: 0
+  m_Name: Dialogue Manger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &410830591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410830590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc77c516dfd4314fb32cc04e807df47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  UIManager: {fileID: 1220462168}
+  player: {fileID: 991472035}
+--- !u!4 &410830592
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410830590}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.5502238, y: -0.93182707, z: -0.053320058}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1756705438}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &433194624
 GameObject:
   m_ObjectHideFlags: 0
@@ -8681,6 +8727,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   debugEnabled: 0
   debugCurrentInteractable: {fileID: 0}
+--- !u!114 &991472035 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2761114769124297127, guid: 805304e89d0032b408a065fbb7c58d08, type: 3}
+  m_PrefabInstance: {fileID: 6263336036684904273}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631075048}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82353b2300d205340a5d24f306f9756d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1055774196
 GameObject:
   m_ObjectHideFlags: 0
@@ -9994,9 +10051,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 410830591}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
-        m_MethodName: DisplayNextString
+        m_MethodName: DisplayNextSentence
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -10044,6 +10101,30 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1420817464}
   m_CullTransparentMesh: 1
+--- !u!1 &1498991792 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9137456971105611655, guid: 6c2c6db686eaa4c43a8d70548fd129d3, type: 3}
+  m_PrefabInstance: {fileID: 8726443442751965045}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1498991797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1498991792}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc3cd1bd98a29c84999c44e22ebeeb9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogueManager: {fileID: 410830591}
+  dialogue:
+    sentances:
+    - I'll sell you a sword for $15.
+    - What? you don't have $15?
+    - Get a job.
+    name: Gnome
 --- !u!1 &1581537074
 GameObject:
   m_ObjectHideFlags: 0
@@ -10248,6 +10329,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 410830592}
   - {fileID: 1220462169}
   - {fileID: 519420032}
   - {fileID: 991472027}
@@ -10672,7 +10754,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9137456971105611655, guid: 6c2c6db686eaa4c43a8d70548fd129d3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1498991797}
   m_SourcePrefab: {fileID: 100100000, guid: 6c2c6db686eaa4c43a8d70548fd129d3, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
