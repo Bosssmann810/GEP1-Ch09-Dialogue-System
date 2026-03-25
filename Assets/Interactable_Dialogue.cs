@@ -3,8 +3,14 @@ using UnityEngine;
 
 public class Interactable_Dialogue : MonoBehaviour, IInteractable
 {
+    
     public DialogueManager dialogueManager;
     public bool inDialogue = false;
+
+    private void Awake()
+    {
+        dialogueManager = ServiceHub.Instance.GetComponentInChildren<DialogueManager>();
+    }
     public void Interact()
     {
         if(inDialogue == true)
